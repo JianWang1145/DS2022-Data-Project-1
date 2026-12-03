@@ -10,3 +10,4 @@ data/pipeline_input.json
 data/transformed_data.json
 tests/sample_output/
 data/local_data.json
+*:Zone.Identifier
