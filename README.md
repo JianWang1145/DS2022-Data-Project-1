@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project uses a set of clinical datas of chronic lymphocytic leukemia (CLL) patients obtained from cBioPortal (Under the TCGA program that is affiliated to the NCI). The pipeline retrieves patient-level data, transforms the original long format to wide format, cleans the data, and exports the transformed data into JSON format. Eventually, the transformed data gets uploaded to a MongoDB cluster. 
+This project uses patient-level clinical data from the Chronic Lymphocytic Leukemia (Broad, Nature Genetics 2022) study available through cBioPortal (Under the TCGA program that is affiliated to the NCI). The pipeline retrieves patient-level data, transforms the original long format to wide format, cleans the data, and exports the transformed data into JSON format. Eventually, the transformed data gets uploaded to a MongoDB cluster. 
 
 ### Data Source:
 
