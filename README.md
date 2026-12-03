@@ -88,3 +88,14 @@ docker run --rm --network none \
     run --no-sync python tests/run_tests.py
 ```
 
+## GHCR
+
+The container used for this project is uploaded to GHCR
+
+link: https://github.com/JianWang1145/DS2022-Data-Project-1/pkgs/container/ds2022-data-project-1
+
+Connect with the following command:
+
+```bash
+docker pull ghcr.io/jianwang1145/ds2022-data-project-1:1.2
+```
