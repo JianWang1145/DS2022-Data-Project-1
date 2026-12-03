@@ -1,0 +1,12 @@
+[
+    {
+        "patientId":"P001",
+        "AGE":"44",
+        "COHORT":"UCSD"
+    },
+    {
+        "patientId":"P002",
+        "AGE":"65",
+        "COHORT":"DFCI"
+    }
+]

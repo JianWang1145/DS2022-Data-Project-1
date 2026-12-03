@@ -1,0 +1,10 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+data/pipeline_input.json
+data/transformed_data.json
+tests/sample_output/

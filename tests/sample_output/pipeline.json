@@ -1,0 +1,12 @@
+[
+    {
+        "patientId":"P001",
+        "AGE":"44",
+        "TREATMENT_AFTER_SAMPLING":"N\/A"
+    },
+    {
+        "patientId":"P003",
+        "AGE":"65",
+        "TREATMENT_AFTER_SAMPLING":"Chemo"
+    }
+]

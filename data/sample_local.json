@@ -1,0 +1,611 @@
+[
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "44"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "46"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "DEATH_DAYS",
+        "value": "4477"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "EXPRESSION_CLUSTER",
+        "value": "EC-u1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_MONTHS",
+        "value": "43.17"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_STATUS",
+        "value": "1:Failure"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "100"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "unmutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_MONTHS",
+        "value": "147.19"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_STATUS",
+        "value": "1:DECEASED"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "PRIOR_TREATMENT_CATEGORY",
+        "value": "Untreated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Female"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_AFTER_SAMPLING",
+        "value": "Chemo + Ab"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "55"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "56"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "DEATH_DAYS",
+        "value": "4699"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "EXPRESSION_CLUSTER",
+        "value": "EC-u1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_MONTHS",
+        "value": "66.64"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_STATUS",
+        "value": "1:Failure"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "100"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "unmutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_MONTHS",
+        "value": "154.49"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_STATUS",
+        "value": "1:DECEASED"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "PRIOR_TREATMENT_CATEGORY",
+        "value": "Untreated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Male"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_AFTER_SAMPLING",
+        "value": "Chemo + Ab"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMjpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0002",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "63"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "63"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "DEATH_DAYS",
+        "value": "1559"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "EXPRESSION_CLUSTER",
+        "value": "EC-u2"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_MONTHS",
+        "value": "27.75"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_STATUS",
+        "value": "1:Failure"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "100"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "unmutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_MONTHS",
+        "value": "51.25"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_STATUS",
+        "value": "1:DECEASED"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "PRIOR_TREATMENT_CATEGORY",
+        "value": "Untreated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Female"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_AFTER_SAMPLING",
+        "value": "Chemo + Ab"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwMzpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0003",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "51"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "51"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "DEATH_DAYS",
+        "value": "0"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "EXPRESSION_CLUSTER",
+        "value": "EC-m4"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_MONTHS",
+        "value": "92.48"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_STATUS",
+        "value": "1:Failure"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "92.28"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "mutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_MONTHS",
+        "value": "183.55"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_STATUS",
+        "value": "0:LIVING"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "PRIOR_TREATMENT_CATEGORY",
+        "value": "Untreated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Male"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_AFTER_SAMPLING",
+        "value": "Chemo + Ab"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNDpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0004",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "36"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "37"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "DEATH_DAYS",
+        "value": "0"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "EXPRESSION_CLUSTER",
+        "value": "EC-u2"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_MONTHS",
+        "value": "59.57"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "FFS_STATUS",
+        "value": "1:Failure"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "100"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "unmutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_MONTHS",
+        "value": "164.35"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "OS_STATUS",
+        "value": "0:LIVING"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "PRIOR_TREATMENT_CATEGORY",
+        "value": "Untreated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Male"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_AFTER_SAMPLING",
+        "value": "Chemo + Ab"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAwNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0005",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE_SAMPLING",
+        "value": "69"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_IDENTITY_PERCENTAGE",
+        "value": "100"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "IGHV_MUTATION_STATUS",
+        "value": "unmutated"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SAMPLE_COUNT",
+        "value": "1"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "SEX",
+        "value": "Male"
+    },
+    {
+        "uniquePatientKey": "UC1DUkMtMDAyNTpjbGxfYnJvYWRfMjAyMg",
+        "patientId": "P-CRC-0025",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "TREATMENT_STATUS",
+        "value": "Pre-treatment"
+    }
+]

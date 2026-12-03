@@ -1,0 +1,16 @@
+[
+    {
+        "uniquePatientKey": "TEST001",
+        "patientId": "P001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "AGE",
+        "value": "44"
+    },
+    {
+        "uniquePatientKey": "TEST001",
+        "patientId": "P001",
+        "studyId": "cll_broad_2022",
+        "clinicalAttributeId": "COHORT",
+        "value": "UCSD"
+    }
+]

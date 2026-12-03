@@ -1,0 +1,6 @@
+[
+    {"patientId": "P001", "AGE": "44", "TREATMENT_AFTER_SAMPLING": "N/A"},
+    {"patientId": "P003", "AGE": "65", "TREATMENT_AFTER_SAMPLING": "Chemo"},
+    {"patientId": "P004", "AGE": "50", "TREATMENT_AFTER_SAMPLING": "N/A"},
+    {"patientId": "P006", "AGE": "72", "TREATMENT_AFTER_SAMPLING": "N/A"}
+]

@@ -1,0 +1,6 @@
+[
+    {"patientId": "P001", "clinicalAttributeId": "AGE", "value": "44"},
+    {"patientId": "P001", "clinicalAttributeId": "COHORT", "value": "UCSD"},
+    {"patientId": "P002", "clinicalAttributeId": "AGE", "value": "65"},
+    {"patientId": "P002", "clinicalAttributeId": "COHORT", "value": "DFCI"}
+]

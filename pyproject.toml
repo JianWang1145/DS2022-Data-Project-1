@@ -1,0 +1,21 @@
+[project]
+name = "ds2022-data-project-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "JianWang9946", email = "jian9946@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "pymongo>=4.20.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+ds2022-data-project-1 = "ds2022_data_project_1:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
